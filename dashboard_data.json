@@ -1,53 +1,53 @@
 {
-  "generated_at": "2026-12-21T23:47:04.017253",
+  "generated_at": "2026-12-22T04:23:50.705974",
   "radar": [
     {
       "angle": 310,
-      "dist": 87,
-      "type": "HOSTILE"
-    },
-    {
-      "angle": 208,
-      "dist": 54,
+      "dist": 35,
       "type": "FRIENDLY"
     },
     {
-      "angle": 224,
+      "angle": 306,
+      "dist": 72,
+      "type": "FRIENDLY"
+    },
+    {
+      "angle": 327,
+      "dist": 29,
+      "type": "HOSTILE"
+    },
+    {
+      "angle": 29,
       "dist": 34,
-      "type": "FRIENDLY"
-    },
-    {
-      "angle": 262,
-      "dist": 50,
-      "type": "FRIENDLY"
-    },
-    {
-      "angle": 45,
-      "dist": 57,
       "type": "HOSTILE"
+    },
+    {
+      "angle": 60,
+      "dist": 46,
+      "type": "UNKNOWN"
     }
   ],
   "logs": [
-    "[23:47:04] main process_id=8675 status=SYNC",
-    "[23:47:04] blog/list process_id=2945 status=SYNC",
-    "[23:47:04] posts process_id=9243 status=SYNC",
-    "[23:47:04] blog process_id=5161 status=SYNC",
-    "[23:47:04] tag/wp-content process_id=5633 status=SYNC",
-    "[23:47:04] wp-content/explore process_id=6820 status=SYNC",
-    "[23:47:04] posts process_id=1751 status=SYNC",
-    "[23:47:04] list/posts process_id=6598 status=SYNC",
-    "[23:47:04] category/search process_id=4932 status=SYNC",
-    "[23:47:04] category/category process_id=5994 status=SYNC",
-    "[23:47:04] categories/main process_id=6424 status=SYNC",
-    "[23:47:04] categories/main process_id=6740 status=SYNC",
-    "[23:47:04] posts process_id=4860 status=SYNC",
-    "[23:47:04] categories process_id=1281 status=SYNC",
-    "[23:47:04] search/app/tag process_id=7999 status=SYNC",
-    "[23:47:04] tag/explore process_id=8295 status=SYNC",
-    "[23:47:04] posts process_id=4567 status=SYNC",
-    "[23:47:04] main/posts/categories process_id=4220 status=SYNC",
-    "[23:47:04] blog/tags/main process_id=2904 status=SYNC",
-    "[23:47:04] category process_id=1294 status=SYNC"
+    "[04:23:50] app/tag process_id=4637 status=SYNC",
+    "[04:23:50] categories/tag process_id=3201 status=SYNC",
+    "[04:23:50] posts/category process_id=2264 status=SYNC",
+    "[04:23:50] app/app/posts process_id=6428 status=SYNC",
+    "[04:23:50] main process_id=2553 status=SYNC",
+    "[04:23:50] posts/categories process_id=2453 status=SYNC",
+    "[04:23:50] posts process_id=2895 status=SYNC",
+    "[04:23:50] search/category/explore process_id=1352 status=SYNC",
+    "[04:23:50] tag/search/tag process_id=5027 status=SYNC",
+    "[04:23:50] list/posts process_id=4815 status=SYNC",
+    "[04:23:50] main/posts/list process_id=1897 status=SYNC",
+    "[04:23:50] tag/wp-content/blog process_id=7010 status=SYNC",
+    "[04:23:50] main/posts process_id=8112 status=SYNC",
+    "[04:23:50] posts/categories process_id=2187 status=SYNC",
+    "[04:23:50] blog process_id=1648 status=SYNC",
+    "[04:23:50] blog/tags process_id=6325 status=SYNC",
+    "[04:23:50] main process_id=2931 status=SYNC",
+    "[04:23:50] categories/search/main process_id=6798 status=SYNC",
+    "[04:23:50] main process_id=1956 status=SYNC",
+    "[04:23:50] category/categories process_id=5557 status=SYNC"
   ],
   "nodes": [
     {
@@ -57,24 +57,24 @@
       "service": "Life-Support",
       "status": "ACTIVE",
       "metrics": {
-        "integrity": 97,
-        "energy": 649,
-        "temp": 233
-      },
-      "fw_version": "v11.3"
-    },
-    {
-      "id": "TER-FUS-001",
-      "sector": "EARTH-CORE",
-      "color": "blue",
-      "service": "Fusion-Reactor",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 96,
-        "energy": 2677,
-        "temp": 618
+        "integrity": 94,
+        "energy": 3487,
+        "temp": 884
       },
       "fw_version": "v10.7"
+    },
+    {
+      "id": "TER-QUA-001",
+      "sector": "EARTH-CORE",
+      "color": "blue",
+      "service": "Quantum-Net",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 99,
+        "energy": 4494,
+        "temp": 732
+      },
+      "fw_version": "v12.0"
     },
     {
       "id": "TER-AI--002",
@@ -83,76 +83,76 @@
       "service": "AI-Cortex",
       "status": "ACTIVE",
       "metrics": {
-        "integrity": 93,
-        "energy": 3752,
-        "temp": 776
+        "integrity": 91,
+        "energy": 1418,
+        "temp": 590
       },
-      "fw_version": "v10.8"
+      "fw_version": "v11.0"
     },
     {
-      "id": "TER-FUS-003",
+      "id": "TER-LIF-003",
+      "sector": "EARTH-CORE",
+      "color": "blue",
+      "service": "Life-Support",
+      "status": "CRITICAL",
+      "metrics": {
+        "integrity": 67,
+        "energy": 3333,
+        "temp": 314
+      },
+      "fw_version": "v12.9"
+    },
+    {
+      "id": "TER-FUS-004",
       "sector": "EARTH-CORE",
       "color": "blue",
       "service": "Fusion-Reactor",
       "status": "ACTIVE",
       "metrics": {
-        "integrity": 96,
-        "energy": 270,
-        "temp": 443
+        "integrity": 100,
+        "energy": 847,
+        "temp": 582
       },
-      "fw_version": "v10.8"
+      "fw_version": "v11.1"
     },
     {
-      "id": "TER-DEF-004",
+      "id": "TER-AI--005",
+      "sector": "EARTH-CORE",
+      "color": "blue",
+      "service": "AI-Cortex",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 93,
+        "energy": 990,
+        "temp": 455
+      },
+      "fw_version": "v10.1"
+    },
+    {
+      "id": "TER-LIF-006",
+      "sector": "EARTH-CORE",
+      "color": "blue",
+      "service": "Life-Support",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 92,
+        "energy": 4742,
+        "temp": 752
+      },
+      "fw_version": "v10.7"
+    },
+    {
+      "id": "TER-DEF-007",
       "sector": "EARTH-CORE",
       "color": "blue",
       "service": "Defense-Grid",
       "status": "ACTIVE",
       "metrics": {
-        "integrity": 99,
-        "energy": 1934,
-        "temp": 625
+        "integrity": 90,
+        "energy": 1983,
+        "temp": 841
       },
-      "fw_version": "v12.0"
-    },
-    {
-      "id": "TER-QUA-005",
-      "sector": "EARTH-CORE",
-      "color": "blue",
-      "service": "Quantum-Net",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 97,
-        "energy": 4198,
-        "temp": 695
-      },
-      "fw_version": "v12.8"
-    },
-    {
-      "id": "TER-FUS-006",
-      "sector": "EARTH-CORE",
-      "color": "blue",
-      "service": "Fusion-Reactor",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 95,
-        "energy": 2225,
-        "temp": 657
-      },
-      "fw_version": "v10.9"
-    },
-    {
-      "id": "TER-QUA-007",
-      "sector": "EARTH-CORE",
-      "color": "blue",
-      "service": "Quantum-Net",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 98,
-        "energy": 1441,
-        "temp": 249
-      },
-      "fw_version": "v10.4"
+      "fw_version": "v12.9"
     },
     {
       "id": "TER-QUA-008",
@@ -161,63 +161,63 @@
       "service": "Quantum-Net",
       "status": "ACTIVE",
       "metrics": {
-        "integrity": 94,
-        "energy": 1895,
-        "temp": 480
+        "integrity": 96,
+        "energy": 2946,
+        "temp": 655
       },
       "fw_version": "v10.5"
     },
     {
-      "id": "TER-DEF-009",
+      "id": "TER-AI--009",
       "sector": "EARTH-CORE",
       "color": "blue",
-      "service": "Defense-Grid",
+      "service": "AI-Cortex",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 93,
+        "energy": 596,
+        "temp": 544
+      },
+      "fw_version": "v11.7"
+    },
+    {
+      "id": "TER-FUS-010",
+      "sector": "EARTH-CORE",
+      "color": "blue",
+      "service": "Fusion-Reactor",
       "status": "ACTIVE",
       "metrics": {
         "integrity": 95,
-        "energy": 2944,
-        "temp": 825
+        "energy": 2750,
+        "temp": 739
       },
-      "fw_version": "v12.6"
+      "fw_version": "v11.4"
     },
     {
-      "id": "TER-QUA-010",
+      "id": "TER-AI--011",
+      "sector": "EARTH-CORE",
+      "color": "blue",
+      "service": "AI-Cortex",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 96,
+        "energy": 2478,
+        "temp": 447
+      },
+      "fw_version": "v12.3"
+    },
+    {
+      "id": "TER-QUA-012",
       "sector": "EARTH-CORE",
       "color": "blue",
       "service": "Quantum-Net",
       "status": "ACTIVE",
       "metrics": {
-        "integrity": 99,
-        "energy": 3064,
-        "temp": 355
+        "integrity": 92,
+        "energy": 3967,
+        "temp": 413
       },
-      "fw_version": "v12.4"
-    },
-    {
-      "id": "TER-FUS-011",
-      "sector": "EARTH-CORE",
-      "color": "blue",
-      "service": "Fusion-Reactor",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 100,
-        "energy": 4127,
-        "temp": 576
-      },
-      "fw_version": "v12.0"
-    },
-    {
-      "id": "TER-FUS-012",
-      "sector": "EARTH-CORE",
-      "color": "blue",
-      "service": "Fusion-Reactor",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 99,
-        "energy": 2058,
-        "temp": 805
-      },
-      "fw_version": "v12.3"
+      "fw_version": "v12.8"
     },
     {
       "id": "TER-FUS-013",
@@ -226,154 +226,232 @@
       "service": "Fusion-Reactor",
       "status": "ACTIVE",
       "metrics": {
-        "integrity": 90,
-        "energy": 2722,
-        "temp": 313
+        "integrity": 93,
+        "energy": 4733,
+        "temp": 553
       },
-      "fw_version": "v11.5"
+      "fw_version": "v11.1"
     },
     {
-      "id": "TER-LIF-014",
-      "sector": "EARTH-CORE",
-      "color": "blue",
-      "service": "Life-Support",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 96,
-        "energy": 3272,
-        "temp": 848
-      },
-      "fw_version": "v10.8"
-    },
-    {
-      "id": "TER-LIF-015",
-      "sector": "EARTH-CORE",
-      "color": "blue",
-      "service": "Life-Support",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 98,
-        "energy": 4184,
-        "temp": 870
-      },
-      "fw_version": "v10.6"
-    },
-    {
-      "id": "TER-AI--016",
+      "id": "TER-AI--014",
       "sector": "EARTH-CORE",
       "color": "blue",
       "service": "AI-Cortex",
       "status": "ACTIVE",
       "metrics": {
-        "integrity": 90,
-        "energy": 4603,
-        "temp": 637
+        "integrity": 100,
+        "energy": 2028,
+        "temp": 582
       },
-      "fw_version": "v10.7"
+      "fw_version": "v10.9"
     },
     {
-      "id": "TER-FUS-017",
+      "id": "TER-FUS-015",
       "sector": "EARTH-CORE",
       "color": "blue",
       "service": "Fusion-Reactor",
       "status": "ACTIVE",
       "metrics": {
-        "integrity": 100,
-        "energy": 1737,
-        "temp": 247
-      },
-      "fw_version": "v10.2"
-    },
-    {
-      "id": "TER-DEF-018",
-      "sector": "EARTH-CORE",
-      "color": "blue",
-      "service": "Defense-Grid",
-      "status": "ACTIVE",
-      "metrics": {
         "integrity": 90,
-        "energy": 3525,
-        "temp": 222
-      },
-      "fw_version": "v12.7"
-    },
-    {
-      "id": "TER-LIF-019",
-      "sector": "EARTH-CORE",
-      "color": "blue",
-      "service": "Life-Support",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 94,
-        "energy": 4260,
-        "temp": 252
-      },
-      "fw_version": "v11.8"
-    },
-    {
-      "id": "LUN-LIF-000",
-      "sector": "LUNAR-BASE",
-      "color": "gray",
-      "service": "Life-Support",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 93,
-        "energy": 887,
-        "temp": 275
-      },
-      "fw_version": "v10.1"
-    },
-    {
-      "id": "LUN-LIF-001",
-      "sector": "LUNAR-BASE",
-      "color": "gray",
-      "service": "Life-Support",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 90,
-        "energy": 1442,
-        "temp": 471
+        "energy": 4528,
+        "temp": 754
       },
       "fw_version": "v11.2"
     },
     {
-      "id": "LUN-AI--002",
-      "sector": "LUNAR-BASE",
-      "color": "gray",
-      "service": "AI-Cortex",
+      "id": "TER-FUS-016",
+      "sector": "EARTH-CORE",
+      "color": "blue",
+      "service": "Fusion-Reactor",
       "status": "ACTIVE",
       "metrics": {
-        "integrity": 98,
-        "energy": 1748,
-        "temp": 466
+        "integrity": 97,
+        "energy": 4910,
+        "temp": 225
       },
-      "fw_version": "v10.0"
+      "fw_version": "v10.2"
     },
     {
-      "id": "LUN-DEF-003",
-      "sector": "LUNAR-BASE",
-      "color": "gray",
+      "id": "TER-LIF-017",
+      "sector": "EARTH-CORE",
+      "color": "blue",
+      "service": "Life-Support",
+      "status": "CRITICAL",
+      "metrics": {
+        "integrity": 74,
+        "energy": 619,
+        "temp": 816
+      },
+      "fw_version": "v10.8"
+    },
+    {
+      "id": "TER-QUA-018",
+      "sector": "EARTH-CORE",
+      "color": "blue",
+      "service": "Quantum-Net",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 95,
+        "energy": 856,
+        "temp": 413
+      },
+      "fw_version": "v10.4"
+    },
+    {
+      "id": "TER-DEF-019",
+      "sector": "EARTH-CORE",
+      "color": "blue",
       "service": "Defense-Grid",
       "status": "ACTIVE",
       "metrics": {
-        "integrity": 94,
-        "energy": 4494,
-        "temp": 870
+        "integrity": 95,
+        "energy": 1925,
+        "temp": 836
+      },
+      "fw_version": "v10.3"
+    },
+    {
+      "id": "TER-FUS-020",
+      "sector": "EARTH-CORE",
+      "color": "blue",
+      "service": "Fusion-Reactor",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 90,
+        "energy": 711,
+        "temp": 622
+      },
+      "fw_version": "v12.1"
+    },
+    {
+      "id": "TER-LIF-021",
+      "sector": "EARTH-CORE",
+      "color": "blue",
+      "service": "Life-Support",
+      "status": "CRITICAL",
+      "metrics": {
+        "integrity": 57,
+        "energy": 2937,
+        "temp": 679
+      },
+      "fw_version": "v10.5"
+    },
+    {
+      "id": "TER-DEF-022",
+      "sector": "EARTH-CORE",
+      "color": "blue",
+      "service": "Defense-Grid",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 92,
+        "energy": 467,
+        "temp": 478
       },
       "fw_version": "v10.1"
     },
     {
-      "id": "LUN-DEF-004",
+      "id": "TER-QUA-023",
+      "sector": "EARTH-CORE",
+      "color": "blue",
+      "service": "Quantum-Net",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 97,
+        "energy": 2546,
+        "temp": 717
+      },
+      "fw_version": "v10.6"
+    },
+    {
+      "id": "TER-DEF-024",
+      "sector": "EARTH-CORE",
+      "color": "blue",
+      "service": "Defense-Grid",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 90,
+        "energy": 3775,
+        "temp": 686
+      },
+      "fw_version": "v10.1"
+    },
+    {
+      "id": "TER-DEF-025",
+      "sector": "EARTH-CORE",
+      "color": "blue",
+      "service": "Defense-Grid",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 100,
+        "energy": 4003,
+        "temp": 349
+      },
+      "fw_version": "v10.0"
+    },
+    {
+      "id": "LUN-DEF-000",
       "sector": "LUNAR-BASE",
       "color": "gray",
       "service": "Defense-Grid",
       "status": "ACTIVE",
       "metrics": {
-        "integrity": 90,
-        "energy": 1088,
-        "temp": 210
+        "integrity": 92,
+        "energy": 3030,
+        "temp": 864
+      },
+      "fw_version": "v10.6"
+    },
+    {
+      "id": "LUN-DEF-001",
+      "sector": "LUNAR-BASE",
+      "color": "gray",
+      "service": "Defense-Grid",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 99,
+        "energy": 3529,
+        "temp": 724
+      },
+      "fw_version": "v10.2"
+    },
+    {
+      "id": "LUN-DEF-002",
+      "sector": "LUNAR-BASE",
+      "color": "gray",
+      "service": "Defense-Grid",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 100,
+        "energy": 3269,
+        "temp": 688
       },
       "fw_version": "v10.4"
+    },
+    {
+      "id": "LUN-FUS-003",
+      "sector": "LUNAR-BASE",
+      "color": "gray",
+      "service": "Fusion-Reactor",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 99,
+        "energy": 3287,
+        "temp": 513
+      },
+      "fw_version": "v10.4"
+    },
+    {
+      "id": "LUN-LIF-004",
+      "sector": "LUNAR-BASE",
+      "color": "gray",
+      "service": "Life-Support",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 100,
+        "energy": 2605,
+        "temp": 452
+      },
+      "fw_version": "v11.8"
     },
     {
       "id": "LUN-AI--005",
@@ -382,115 +460,115 @@
       "service": "AI-Cortex",
       "status": "ACTIVE",
       "metrics": {
-        "integrity": 92,
-        "energy": 3313,
-        "temp": 259
+        "integrity": 96,
+        "energy": 3745,
+        "temp": 343
       },
-      "fw_version": "v10.8"
+      "fw_version": "v10.7"
     },
     {
-      "id": "LUN-QUA-006",
+      "id": "LUN-FUS-006",
+      "sector": "LUNAR-BASE",
+      "color": "gray",
+      "service": "Fusion-Reactor",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 94,
+        "energy": 1901,
+        "temp": 666
+      },
+      "fw_version": "v12.0"
+    },
+    {
+      "id": "LUN-QUA-007",
       "sector": "LUNAR-BASE",
       "color": "gray",
       "service": "Quantum-Net",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 95,
-        "energy": 1538,
-        "temp": 517
-      },
-      "fw_version": "v11.6"
-    },
-    {
-      "id": "LUN-LIF-007",
-      "sector": "LUNAR-BASE",
-      "color": "gray",
-      "service": "Life-Support",
       "status": "ACTIVE",
       "metrics": {
         "integrity": 97,
-        "energy": 1969,
-        "temp": 217
+        "energy": 3725,
+        "temp": 513
       },
-      "fw_version": "v12.3"
+      "fw_version": "v11.1"
     },
     {
-      "id": "LUN-LIF-008",
+      "id": "LUN-AI--008",
       "sector": "LUNAR-BASE",
       "color": "gray",
-      "service": "Life-Support",
+      "service": "AI-Cortex",
       "status": "ACTIVE",
       "metrics": {
-        "integrity": 90,
-        "energy": 2484,
-        "temp": 802
+        "integrity": 94,
+        "energy": 4612,
+        "temp": 305
       },
-      "fw_version": "v10.5"
+      "fw_version": "v11.8"
     },
     {
-      "id": "LUN-QUA-009",
+      "id": "LUN-AI--009",
       "sector": "LUNAR-BASE",
       "color": "gray",
-      "service": "Quantum-Net",
+      "service": "AI-Cortex",
       "status": "ACTIVE",
       "metrics": {
-        "integrity": 91,
-        "energy": 3896,
-        "temp": 836
+        "integrity": 93,
+        "energy": 2979,
+        "temp": 188
       },
-      "fw_version": "v10.8"
+      "fw_version": "v10.3"
     },
     {
-      "id": "LUN-AI--010",
+      "id": "LUN-DEF-010",
+      "sector": "LUNAR-BASE",
+      "color": "gray",
+      "service": "Defense-Grid",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 99,
+        "energy": 2409,
+        "temp": 476
+      },
+      "fw_version": "v11.2"
+    },
+    {
+      "id": "LUN-AI--011",
+      "sector": "LUNAR-BASE",
+      "color": "gray",
+      "service": "AI-Cortex",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 93,
+        "energy": 4482,
+        "temp": 433
+      },
+      "fw_version": "v12.6"
+    },
+    {
+      "id": "LUN-AI--012",
       "sector": "LUNAR-BASE",
       "color": "gray",
       "service": "AI-Cortex",
       "status": "ACTIVE",
       "metrics": {
         "integrity": 91,
-        "energy": 4338,
-        "temp": 631
+        "energy": 792,
+        "temp": 458
       },
-      "fw_version": "v12.4"
+      "fw_version": "v10.2"
     },
     {
-      "id": "LUN-LIF-011",
+      "id": "LUN-QUA-013",
       "sector": "LUNAR-BASE",
       "color": "gray",
-      "service": "Life-Support",
+      "service": "Quantum-Net",
       "status": "ACTIVE",
       "metrics": {
-        "integrity": 94,
-        "energy": 2914,
-        "temp": 133
+        "integrity": 98,
+        "energy": 4217,
+        "temp": 695
       },
-      "fw_version": "v11.6"
-    },
-    {
-      "id": "LUN-LIF-012",
-      "sector": "LUNAR-BASE",
-      "color": "gray",
-      "service": "Life-Support",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 91,
-        "energy": 1591,
-        "temp": 174
-      },
-      "fw_version": "v10.8"
-    },
-    {
-      "id": "LUN-FUS-013",
-      "sector": "LUNAR-BASE",
-      "color": "gray",
-      "service": "Fusion-Reactor",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 95,
-        "energy": 4009,
-        "temp": 274
-      },
-      "fw_version": "v11.0"
+      "fw_version": "v11.3"
     },
     {
       "id": "LUN-LIF-014",
@@ -500,49 +578,49 @@
       "status": "ACTIVE",
       "metrics": {
         "integrity": 93,
-        "energy": 4211,
-        "temp": 733
-      },
-      "fw_version": "v10.0"
-    },
-    {
-      "id": "LUN-DEF-015",
-      "sector": "LUNAR-BASE",
-      "color": "gray",
-      "service": "Defense-Grid",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 95,
-        "energy": 784,
-        "temp": 707
-      },
-      "fw_version": "v10.7"
-    },
-    {
-      "id": "LUN-QUA-016",
-      "sector": "LUNAR-BASE",
-      "color": "gray",
-      "service": "Quantum-Net",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 100,
-        "energy": 2144,
-        "temp": 888
+        "energy": 4267,
+        "temp": 816
       },
       "fw_version": "v12.9"
     },
     {
-      "id": "LUN-AI--017",
+      "id": "LUN-LIF-015",
+      "sector": "LUNAR-BASE",
+      "color": "gray",
+      "service": "Life-Support",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 100,
+        "energy": 3475,
+        "temp": 555
+      },
+      "fw_version": "v12.8"
+    },
+    {
+      "id": "LUN-AI--016",
       "sector": "LUNAR-BASE",
       "color": "gray",
       "service": "AI-Cortex",
       "status": "ACTIVE",
       "metrics": {
-        "integrity": 94,
-        "energy": 862,
-        "temp": 303
+        "integrity": 99,
+        "energy": 1984,
+        "temp": 422
       },
-      "fw_version": "v10.7"
+      "fw_version": "v11.6"
+    },
+    {
+      "id": "LUN-DEF-017",
+      "sector": "LUNAR-BASE",
+      "color": "gray",
+      "service": "Defense-Grid",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 90,
+        "energy": 4535,
+        "temp": 363
+      },
+      "fw_version": "v12.0"
     },
     {
       "id": "LUN-DEF-018",
@@ -551,154 +629,115 @@
       "service": "Defense-Grid",
       "status": "ACTIVE",
       "metrics": {
-        "integrity": 95,
-        "energy": 1076,
-        "temp": 290
+        "integrity": 97,
+        "energy": 4289,
+        "temp": 605
       },
-      "fw_version": "v10.1"
+      "fw_version": "v12.8"
     },
     {
-      "id": "LUN-LIF-019",
-      "sector": "LUNAR-BASE",
-      "color": "gray",
-      "service": "Life-Support",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 99,
-        "energy": 3723,
-        "temp": 490
-      },
-      "fw_version": "v11.2"
-    },
-    {
-      "id": "LUN-LIF-020",
-      "sector": "LUNAR-BASE",
-      "color": "gray",
-      "service": "Life-Support",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 91,
-        "energy": 4473,
-        "temp": 626
-      },
-      "fw_version": "v11.6"
-    },
-    {
-      "id": "LUN-AI--021",
-      "sector": "LUNAR-BASE",
-      "color": "gray",
-      "service": "AI-Cortex",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 99,
-        "energy": 3202,
-        "temp": 445
-      },
-      "fw_version": "v10.4"
-    },
-    {
-      "id": "LUN-LIF-022",
-      "sector": "LUNAR-BASE",
-      "color": "gray",
-      "service": "Life-Support",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 94,
-        "energy": 240,
-        "temp": 111
-      },
-      "fw_version": "v10.5"
-    },
-    {
-      "id": "LUN-QUA-023",
+      "id": "LUN-QUA-019",
       "sector": "LUNAR-BASE",
       "color": "gray",
       "service": "Quantum-Net",
       "status": "ACTIVE",
       "metrics": {
-        "integrity": 93,
-        "energy": 3356,
-        "temp": 503
+        "integrity": 98,
+        "energy": 3348,
+        "temp": 769
       },
-      "fw_version": "v11.5"
+      "fw_version": "v11.0"
     },
     {
-      "id": "LUN-FUS-024",
+      "id": "LUN-AI--020",
       "sector": "LUNAR-BASE",
       "color": "gray",
-      "service": "Fusion-Reactor",
+      "service": "AI-Cortex",
       "status": "ACTIVE",
       "metrics": {
         "integrity": 98,
-        "energy": 429,
-        "temp": 459
+        "energy": 3691,
+        "temp": 589
       },
-      "fw_version": "v11.5"
+      "fw_version": "v10.3"
+    },
+    {
+      "id": "LUN-QUA-021",
+      "sector": "LUNAR-BASE",
+      "color": "gray",
+      "service": "Quantum-Net",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 97,
+        "energy": 1968,
+        "temp": 295
+      },
+      "fw_version": "v11.7"
     },
     {
       "id": "MRS-AI--000",
       "sector": "MARS-COLONY",
       "color": "red",
       "service": "AI-Cortex",
-      "status": "CRITICAL",
+      "status": "ACTIVE",
       "metrics": {
-        "integrity": 69,
-        "energy": 3823,
-        "temp": 475
+        "integrity": 90,
+        "energy": 2593,
+        "temp": 835
       },
-      "fw_version": "v11.6"
+      "fw_version": "v11.3"
     },
     {
-      "id": "MRS-AI--001",
+      "id": "MRS-QUA-001",
+      "sector": "MARS-COLONY",
+      "color": "red",
+      "service": "Quantum-Net",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 91,
+        "energy": 890,
+        "temp": 290
+      },
+      "fw_version": "v10.7"
+    },
+    {
+      "id": "MRS-AI--002",
       "sector": "MARS-COLONY",
       "color": "red",
       "service": "AI-Cortex",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 95,
+        "energy": 705,
+        "temp": 286
+      },
+      "fw_version": "v11.9"
+    },
+    {
+      "id": "MRS-QUA-003",
+      "sector": "MARS-COLONY",
+      "color": "red",
+      "service": "Quantum-Net",
       "status": "ACTIVE",
       "metrics": {
         "integrity": 93,
-        "energy": 2531,
-        "temp": 534
+        "energy": 3055,
+        "temp": 645
       },
-      "fw_version": "v12.7"
+      "fw_version": "v11.1"
     },
     {
-      "id": "MRS-LIF-002",
+      "id": "MRS-QUA-004",
       "sector": "MARS-COLONY",
       "color": "red",
-      "service": "Life-Support",
+      "service": "Quantum-Net",
       "status": "ACTIVE",
       "metrics": {
-        "integrity": 99,
-        "energy": 4539,
-        "temp": 844
+        "integrity": 97,
+        "energy": 1670,
+        "temp": 174
       },
       "fw_version": "v11.5"
-    },
-    {
-      "id": "MRS-AI--003",
-      "sector": "MARS-COLONY",
-      "color": "red",
-      "service": "AI-Cortex",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 90,
-        "energy": 4620,
-        "temp": 436
-      },
-      "fw_version": "v12.6"
-    },
-    {
-      "id": "MRS-LIF-004",
-      "sector": "MARS-COLONY",
-      "color": "red",
-      "service": "Life-Support",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 90,
-        "energy": 3765,
-        "temp": 416
-      },
-      "fw_version": "v10.0"
     },
     {
       "id": "MRS-LIF-005",
@@ -707,76 +746,76 @@
       "service": "Life-Support",
       "status": "ACTIVE",
       "metrics": {
-        "integrity": 93,
-        "energy": 4771,
-        "temp": 567
+        "integrity": 100,
+        "energy": 2675,
+        "temp": 199
       },
-      "fw_version": "v10.9"
+      "fw_version": "v12.6"
     },
     {
-      "id": "MRS-FUS-006",
-      "sector": "MARS-COLONY",
-      "color": "red",
-      "service": "Fusion-Reactor",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 93,
-        "energy": 3418,
-        "temp": 355
-      },
-      "fw_version": "v11.7"
-    },
-    {
-      "id": "MRS-LIF-007",
-      "sector": "MARS-COLONY",
-      "color": "red",
-      "service": "Life-Support",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 91,
-        "energy": 3772,
-        "temp": 469
-      },
-      "fw_version": "v10.2"
-    },
-    {
-      "id": "MRS-QUA-008",
-      "sector": "MARS-COLONY",
-      "color": "red",
-      "service": "Quantum-Net",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 99,
-        "energy": 748,
-        "temp": 456
-      },
-      "fw_version": "v11.9"
-    },
-    {
-      "id": "MRS-DEF-009",
+      "id": "MRS-DEF-006",
       "sector": "MARS-COLONY",
       "color": "red",
       "service": "Defense-Grid",
       "status": "ACTIVE",
       "metrics": {
-        "integrity": 97,
-        "energy": 3703,
-        "temp": 296
+        "integrity": 94,
+        "energy": 1505,
+        "temp": 437
       },
-      "fw_version": "v11.1"
+      "fw_version": "v11.0"
     },
     {
-      "id": "MRS-FUS-010",
+      "id": "MRS-QUA-007",
+      "sector": "MARS-COLONY",
+      "color": "red",
+      "service": "Quantum-Net",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 90,
+        "energy": 4506,
+        "temp": 543
+      },
+      "fw_version": "v12.3"
+    },
+    {
+      "id": "MRS-FUS-008",
       "sector": "MARS-COLONY",
       "color": "red",
       "service": "Fusion-Reactor",
-      "status": "CRITICAL",
+      "status": "ACTIVE",
       "metrics": {
-        "integrity": 96,
-        "energy": 3963,
-        "temp": 761
+        "integrity": 95,
+        "energy": 3416,
+        "temp": 436
       },
-      "fw_version": "v11.2"
+      "fw_version": "v10.7"
+    },
+    {
+      "id": "MRS-LIF-009",
+      "sector": "MARS-COLONY",
+      "color": "red",
+      "service": "Life-Support",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 90,
+        "energy": 1955,
+        "temp": 356
+      },
+      "fw_version": "v10.1"
+    },
+    {
+      "id": "MRS-LIF-010",
+      "sector": "MARS-COLONY",
+      "color": "red",
+      "service": "Life-Support",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 92,
+        "energy": 1622,
+        "temp": 123
+      },
+      "fw_version": "v11.8"
     },
     {
       "id": "MRS-AI--011",
@@ -785,440 +824,310 @@
       "service": "AI-Cortex",
       "status": "ACTIVE",
       "metrics": {
-        "integrity": 93,
-        "energy": 2039,
-        "temp": 110
-      },
-      "fw_version": "v10.2"
-    },
-    {
-      "id": "MRS-QUA-012",
-      "sector": "MARS-COLONY",
-      "color": "red",
-      "service": "Quantum-Net",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 94,
-        "energy": 4789,
-        "temp": 839
-      },
-      "fw_version": "v12.1"
-    },
-    {
-      "id": "MRS-QUA-013",
-      "sector": "MARS-COLONY",
-      "color": "red",
-      "service": "Quantum-Net",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 93,
-        "energy": 3224,
-        "temp": 351
-      },
-      "fw_version": "v10.0"
-    },
-    {
-      "id": "MRS-QUA-014",
-      "sector": "MARS-COLONY",
-      "color": "red",
-      "service": "Quantum-Net",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 90,
-        "energy": 4685,
-        "temp": 576
-      },
-      "fw_version": "v11.6"
-    },
-    {
-      "id": "MRS-LIF-015",
-      "sector": "MARS-COLONY",
-      "color": "red",
-      "service": "Life-Support",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 92,
-        "energy": 2779,
-        "temp": 290
-      },
-      "fw_version": "v12.6"
-    },
-    {
-      "id": "MRS-FUS-016",
-      "sector": "MARS-COLONY",
-      "color": "red",
-      "service": "Fusion-Reactor",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 94,
-        "energy": 468,
-        "temp": 283
-      },
-      "fw_version": "v12.5"
-    },
-    {
-      "id": "MRS-LIF-017",
-      "sector": "MARS-COLONY",
-      "color": "red",
-      "service": "Life-Support",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 98,
-        "energy": 4376,
-        "temp": 560
-      },
-      "fw_version": "v12.9"
-    },
-    {
-      "id": "MRS-AI--018",
-      "sector": "MARS-COLONY",
-      "color": "red",
-      "service": "AI-Cortex",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 92,
-        "energy": 770,
-        "temp": 438
-      },
-      "fw_version": "v12.9"
-    },
-    {
-      "id": "MRS-QUA-019",
-      "sector": "MARS-COLONY",
-      "color": "red",
-      "service": "Quantum-Net",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 93,
-        "energy": 3883,
-        "temp": 242
-      },
-      "fw_version": "v12.4"
-    },
-    {
-      "id": "MRS-DEF-020",
-      "sector": "MARS-COLONY",
-      "color": "red",
-      "service": "Defense-Grid",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 100,
-        "energy": 4738,
-        "temp": 803
+        "integrity": 97,
+        "energy": 567,
+        "temp": 272
       },
       "fw_version": "v12.2"
     },
     {
-      "id": "MRS-FUS-021",
-      "sector": "MARS-COLONY",
-      "color": "red",
-      "service": "Fusion-Reactor",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 90,
-        "energy": 3025,
-        "temp": 416
-      },
-      "fw_version": "v10.9"
-    },
-    {
-      "id": "MRS-LIF-022",
+      "id": "MRS-LIF-012",
       "sector": "MARS-COLONY",
       "color": "red",
       "service": "Life-Support",
       "status": "ACTIVE",
       "metrics": {
-        "integrity": 100,
-        "energy": 278,
-        "temp": 445
-      },
-      "fw_version": "v12.0"
-    },
-    {
-      "id": "MRS-DEF-023",
-      "sector": "MARS-COLONY",
-      "color": "red",
-      "service": "Defense-Grid",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 98,
-        "energy": 3703,
-        "temp": 666
-      },
-      "fw_version": "v10.5"
-    },
-    {
-      "id": "MRS-DEF-024",
-      "sector": "MARS-COLONY",
-      "color": "red",
-      "service": "Defense-Grid",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 96,
-        "energy": 1995,
-        "temp": 406
-      },
-      "fw_version": "v10.3"
-    },
-    {
-      "id": "MRS-DEF-025",
-      "sector": "MARS-COLONY",
-      "color": "red",
-      "service": "Defense-Grid",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 92,
-        "energy": 1349,
-        "temp": 463
-      },
-      "fw_version": "v10.9"
-    },
-    {
-      "id": "MRS-FUS-026",
-      "sector": "MARS-COLONY",
-      "color": "red",
-      "service": "Fusion-Reactor",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 95,
-        "energy": 3712,
-        "temp": 843
-      },
-      "fw_version": "v11.2"
-    },
-    {
-      "id": "MRS-QUA-027",
-      "sector": "MARS-COLONY",
-      "color": "red",
-      "service": "Quantum-Net",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 92,
-        "energy": 4883,
-        "temp": 115
-      },
-      "fw_version": "v11.2"
-    },
-    {
-      "id": "MRS-QUA-028",
-      "sector": "MARS-COLONY",
-      "color": "red",
-      "service": "Quantum-Net",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 96,
-        "energy": 3078,
-        "temp": 770
+        "integrity": 99,
+        "energy": 3996,
+        "temp": 359
       },
       "fw_version": "v11.6"
     },
     {
-      "id": "MRS-DEF-029",
+      "id": "MRS-FUS-013",
       "sector": "MARS-COLONY",
       "color": "red",
-      "service": "Defense-Grid",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 100,
-        "energy": 2761,
-        "temp": 178
-      },
-      "fw_version": "v11.5"
-    },
-    {
-      "id": "TTN-DEF-000",
-      "sector": "TITAN-OUTPOST",
-      "color": "yellow",
-      "service": "Defense-Grid",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 99,
-        "energy": 4502,
-        "temp": 809
-      },
-      "fw_version": "v11.4"
-    },
-    {
-      "id": "TTN-AI--001",
-      "sector": "TITAN-OUTPOST",
-      "color": "yellow",
-      "service": "AI-Cortex",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 99,
-        "energy": 1471,
-        "temp": 259
-      },
-      "fw_version": "v12.0"
-    },
-    {
-      "id": "TTN-DEF-002",
-      "sector": "TITAN-OUTPOST",
-      "color": "yellow",
-      "service": "Defense-Grid",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 90,
-        "energy": 384,
-        "temp": 472
-      },
-      "fw_version": "v12.8"
-    },
-    {
-      "id": "TTN-FUS-003",
-      "sector": "TITAN-OUTPOST",
-      "color": "yellow",
       "service": "Fusion-Reactor",
       "status": "ACTIVE",
       "metrics": {
-        "integrity": 94,
-        "energy": 1948,
-        "temp": 690
+        "integrity": 96,
+        "energy": 1556,
+        "temp": 256
       },
-      "fw_version": "v11.0"
+      "fw_version": "v11.3"
     },
     {
-      "id": "TTN-FUS-004",
-      "sector": "TITAN-OUTPOST",
-      "color": "yellow",
-      "service": "Fusion-Reactor",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 94,
-        "energy": 227,
-        "temp": 425
-      },
-      "fw_version": "v12.8"
-    },
-    {
-      "id": "TTN-AI--005",
-      "sector": "TITAN-OUTPOST",
-      "color": "yellow",
-      "service": "AI-Cortex",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 97,
-        "energy": 3130,
-        "temp": 576
-      },
-      "fw_version": "v12.8"
-    },
-    {
-      "id": "TTN-LIF-006",
-      "sector": "TITAN-OUTPOST",
-      "color": "yellow",
-      "service": "Life-Support",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 93,
-        "energy": 901,
-        "temp": 313
-      },
-      "fw_version": "v10.3"
-    },
-    {
-      "id": "TTN-FUS-007",
-      "sector": "TITAN-OUTPOST",
-      "color": "yellow",
-      "service": "Fusion-Reactor",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 95,
-        "energy": 621,
-        "temp": 477
-      },
-      "fw_version": "v11.8"
-    },
-    {
-      "id": "TTN-QUA-008",
-      "sector": "TITAN-OUTPOST",
-      "color": "yellow",
-      "service": "Quantum-Net",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 93,
-        "energy": 3828,
-        "temp": 643
-      },
-      "fw_version": "v11.1"
-    },
-    {
-      "id": "TTN-QUA-009",
-      "sector": "TITAN-OUTPOST",
-      "color": "yellow",
-      "service": "Quantum-Net",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 99,
-        "energy": 2381,
-        "temp": 196
-      },
-      "fw_version": "v10.3"
-    },
-    {
-      "id": "TTN-FUS-010",
-      "sector": "TITAN-OUTPOST",
-      "color": "yellow",
-      "service": "Fusion-Reactor",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 99,
-        "energy": 321,
-        "temp": 382
-      },
-      "fw_version": "v12.7"
-    },
-    {
-      "id": "TTN-AI--011",
-      "sector": "TITAN-OUTPOST",
-      "color": "yellow",
-      "service": "AI-Cortex",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 94,
-        "energy": 2233,
-        "temp": 798
-      },
-      "fw_version": "v10.1"
-    },
-    {
-      "id": "TTN-AI--012",
-      "sector": "TITAN-OUTPOST",
-      "color": "yellow",
+      "id": "MRS-AI--014",
+      "sector": "MARS-COLONY",
+      "color": "red",
       "service": "AI-Cortex",
       "status": "ACTIVE",
       "metrics": {
         "integrity": 91,
-        "energy": 2190,
+        "energy": 2886,
         "temp": 150
       },
-      "fw_version": "v11.4"
+      "fw_version": "v12.0"
     },
     {
-      "id": "TTN-FUS-013",
-      "sector": "TITAN-OUTPOST",
-      "color": "yellow",
+      "id": "MRS-AI--015",
+      "sector": "MARS-COLONY",
+      "color": "red",
+      "service": "AI-Cortex",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 96,
+        "energy": 3094,
+        "temp": 435
+      },
+      "fw_version": "v11.3"
+    },
+    {
+      "id": "MRS-LIF-016",
+      "sector": "MARS-COLONY",
+      "color": "red",
+      "service": "Life-Support",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 90,
+        "energy": 2687,
+        "temp": 861
+      },
+      "fw_version": "v10.5"
+    },
+    {
+      "id": "MRS-QUA-017",
+      "sector": "MARS-COLONY",
+      "color": "red",
+      "service": "Quantum-Net",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 95,
+        "energy": 2482,
+        "temp": 432
+      },
+      "fw_version": "v12.3"
+    },
+    {
+      "id": "MRS-LIF-018",
+      "sector": "MARS-COLONY",
+      "color": "red",
+      "service": "Life-Support",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 94,
+        "energy": 1992,
+        "temp": 223
+      },
+      "fw_version": "v11.7"
+    },
+    {
+      "id": "MRS-FUS-019",
+      "sector": "MARS-COLONY",
+      "color": "red",
       "service": "Fusion-Reactor",
       "status": "CRITICAL",
       "metrics": {
-        "integrity": 82,
-        "energy": 4355,
-        "temp": 176
+        "integrity": 90,
+        "energy": 3544,
+        "temp": 582
       },
-      "fw_version": "v12.2"
+      "fw_version": "v11.2"
     },
     {
-      "id": "TTN-LIF-014",
+      "id": "TTN-FUS-000",
+      "sector": "TITAN-OUTPOST",
+      "color": "yellow",
+      "service": "Fusion-Reactor",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 99,
+        "energy": 4385,
+        "temp": 828
+      },
+      "fw_version": "v12.6"
+    },
+    {
+      "id": "TTN-DEF-001",
+      "sector": "TITAN-OUTPOST",
+      "color": "yellow",
+      "service": "Defense-Grid",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 94,
+        "energy": 886,
+        "temp": 278
+      },
+      "fw_version": "v10.5"
+    },
+    {
+      "id": "TTN-LIF-002",
+      "sector": "TITAN-OUTPOST",
+      "color": "yellow",
+      "service": "Life-Support",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 97,
+        "energy": 4747,
+        "temp": 343
+      },
+      "fw_version": "v10.3"
+    },
+    {
+      "id": "TTN-DEF-003",
+      "sector": "TITAN-OUTPOST",
+      "color": "yellow",
+      "service": "Defense-Grid",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 95,
+        "energy": 588,
+        "temp": 726
+      },
+      "fw_version": "v10.3"
+    },
+    {
+      "id": "TTN-LIF-004",
       "sector": "TITAN-OUTPOST",
       "color": "yellow",
       "service": "Life-Support",
       "status": "ACTIVE",
       "metrics": {
         "integrity": 93,
-        "energy": 4754,
-        "temp": 235
+        "energy": 2817,
+        "temp": 266
       },
-      "fw_version": "v10.8"
+      "fw_version": "v10.4"
+    },
+    {
+      "id": "TTN-QUA-005",
+      "sector": "TITAN-OUTPOST",
+      "color": "yellow",
+      "service": "Quantum-Net",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 94,
+        "energy": 898,
+        "temp": 518
+      },
+      "fw_version": "v10.7"
+    },
+    {
+      "id": "TTN-DEF-006",
+      "sector": "TITAN-OUTPOST",
+      "color": "yellow",
+      "service": "Defense-Grid",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 91,
+        "energy": 2204,
+        "temp": 318
+      },
+      "fw_version": "v12.1"
+    },
+    {
+      "id": "TTN-AI--007",
+      "sector": "TITAN-OUTPOST",
+      "color": "yellow",
+      "service": "AI-Cortex",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 92,
+        "energy": 3195,
+        "temp": 645
+      },
+      "fw_version": "v11.2"
+    },
+    {
+      "id": "TTN-DEF-008",
+      "sector": "TITAN-OUTPOST",
+      "color": "yellow",
+      "service": "Defense-Grid",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 94,
+        "energy": 3789,
+        "temp": 259
+      },
+      "fw_version": "v11.4"
+    },
+    {
+      "id": "TTN-AI--009",
+      "sector": "TITAN-OUTPOST",
+      "color": "yellow",
+      "service": "AI-Cortex",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 100,
+        "energy": 2278,
+        "temp": 103
+      },
+      "fw_version": "v11.3"
+    },
+    {
+      "id": "TTN-AI--010",
+      "sector": "TITAN-OUTPOST",
+      "color": "yellow",
+      "service": "AI-Cortex",
+      "status": "CRITICAL",
+      "metrics": {
+        "integrity": 52,
+        "energy": 2096,
+        "temp": 129
+      },
+      "fw_version": "v10.2"
+    },
+    {
+      "id": "TTN-DEF-011",
+      "sector": "TITAN-OUTPOST",
+      "color": "yellow",
+      "service": "Defense-Grid",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 93,
+        "energy": 437,
+        "temp": 842
+      },
+      "fw_version": "v10.3"
+    },
+    {
+      "id": "TTN-QUA-012",
+      "sector": "TITAN-OUTPOST",
+      "color": "yellow",
+      "service": "Quantum-Net",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 100,
+        "energy": 318,
+        "temp": 587
+      },
+      "fw_version": "v12.9"
+    },
+    {
+      "id": "TTN-LIF-013",
+      "sector": "TITAN-OUTPOST",
+      "color": "yellow",
+      "service": "Life-Support",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 97,
+        "energy": 3206,
+        "temp": 896
+      },
+      "fw_version": "v12.3"
+    },
+    {
+      "id": "TTN-DEF-014",
+      "sector": "TITAN-OUTPOST",
+      "color": "yellow",
+      "service": "Defense-Grid",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 98,
+        "energy": 2051,
+        "temp": 136
+      },
+      "fw_version": "v10.6"
     },
     {
       "id": "TTN-DEF-015",
@@ -1227,167 +1136,128 @@
       "service": "Defense-Grid",
       "status": "ACTIVE",
       "metrics": {
-        "integrity": 91,
-        "energy": 227,
-        "temp": 347
-      },
-      "fw_version": "v10.5"
-    },
-    {
-      "id": "TTN-LIF-016",
-      "sector": "TITAN-OUTPOST",
-      "color": "yellow",
-      "service": "Life-Support",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 98,
-        "energy": 2353,
-        "temp": 424
-      },
-      "fw_version": "v11.2"
-    },
-    {
-      "id": "TTN-QUA-017",
-      "sector": "TITAN-OUTPOST",
-      "color": "yellow",
-      "service": "Quantum-Net",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 90,
-        "energy": 297,
-        "temp": 511
-      },
-      "fw_version": "v11.9"
-    },
-    {
-      "id": "TTN-DEF-018",
-      "sector": "TITAN-OUTPOST",
-      "color": "yellow",
-      "service": "Defense-Grid",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 94,
-        "energy": 792,
-        "temp": 526
-      },
-      "fw_version": "v12.3"
-    },
-    {
-      "id": "TTN-DEF-019",
-      "sector": "TITAN-OUTPOST",
-      "color": "yellow",
-      "service": "Defense-Grid",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 95,
-        "energy": 417,
-        "temp": 596
-      },
-      "fw_version": "v12.6"
-    },
-    {
-      "id": "TTN-FUS-020",
-      "sector": "TITAN-OUTPOST",
-      "color": "yellow",
-      "service": "Fusion-Reactor",
-      "status": "ACTIVE",
-      "metrics": {
         "integrity": 92,
-        "energy": 1393,
-        "temp": 109
+        "energy": 520,
+        "temp": 267
       },
-      "fw_version": "v10.1"
+      "fw_version": "v12.1"
     },
     {
-      "id": "TTN-DEF-021",
-      "sector": "TITAN-OUTPOST",
-      "color": "yellow",
-      "service": "Defense-Grid",
-      "status": "CRITICAL",
-      "metrics": {
-        "integrity": 64,
-        "energy": 4986,
-        "temp": 870
-      },
-      "fw_version": "v11.4"
-    },
-    {
-      "id": "TTN-AI--022",
+      "id": "TTN-AI--016",
       "sector": "TITAN-OUTPOST",
       "color": "yellow",
       "service": "AI-Cortex",
       "status": "ACTIVE",
       "metrics": {
-        "integrity": 95,
-        "energy": 3433,
-        "temp": 569
-      },
-      "fw_version": "v10.0"
-    },
-    {
-      "id": "TTN-LIF-023",
-      "sector": "TITAN-OUTPOST",
-      "color": "yellow",
-      "service": "Life-Support",
-      "status": "ACTIVE",
-      "metrics": {
         "integrity": 92,
-        "energy": 4575,
-        "temp": 871
+        "energy": 2201,
+        "temp": 559
       },
-      "fw_version": "v12.5"
+      "fw_version": "v11.0"
     },
     {
-      "id": "TTN-FUS-024",
+      "id": "TTN-FUS-017",
       "sector": "TITAN-OUTPOST",
       "color": "yellow",
       "service": "Fusion-Reactor",
       "status": "ACTIVE",
       "metrics": {
-        "integrity": 95,
-        "energy": 2775,
-        "temp": 598
+        "integrity": 98,
+        "energy": 485,
+        "temp": 695
       },
-      "fw_version": "v12.3"
+      "fw_version": "v11.6"
     },
     {
-      "id": "TTN-QUA-025",
+      "id": "TTN-AI--018",
+      "sector": "TITAN-OUTPOST",
+      "color": "yellow",
+      "service": "AI-Cortex",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 96,
+        "energy": 3108,
+        "temp": 416
+      },
+      "fw_version": "v10.5"
+    },
+    {
+      "id": "TTN-LIF-019",
+      "sector": "TITAN-OUTPOST",
+      "color": "yellow",
+      "service": "Life-Support",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 94,
+        "energy": 4067,
+        "temp": 611
+      },
+      "fw_version": "v11.6"
+    },
+    {
+      "id": "TTN-AI--020",
+      "sector": "TITAN-OUTPOST",
+      "color": "yellow",
+      "service": "AI-Cortex",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 96,
+        "energy": 4976,
+        "temp": 852
+      },
+      "fw_version": "v11.8"
+    },
+    {
+      "id": "TTN-QUA-021",
       "sector": "TITAN-OUTPOST",
       "color": "yellow",
       "service": "Quantum-Net",
       "status": "ACTIVE",
       "metrics": {
-        "integrity": 96,
-        "energy": 310,
-        "temp": 846
+        "integrity": 95,
+        "energy": 2720,
+        "temp": 750
+      },
+      "fw_version": "v10.4"
+    },
+    {
+      "id": "TTN-FUS-022",
+      "sector": "TITAN-OUTPOST",
+      "color": "yellow",
+      "service": "Fusion-Reactor",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 97,
+        "energy": 784,
+        "temp": 438
+      },
+      "fw_version": "v10.1"
+    },
+    {
+      "id": "ORB-DEF-000",
+      "sector": "ORBITAL-STATION",
+      "color": "cyan",
+      "service": "Defense-Grid",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 92,
+        "energy": 1402,
+        "temp": 256
       },
       "fw_version": "v10.6"
     },
     {
-      "id": "ORB-LIF-000",
+      "id": "ORB-LIF-001",
       "sector": "ORBITAL-STATION",
       "color": "cyan",
       "service": "Life-Support",
-      "status": "ACTIVE",
+      "status": "CRITICAL",
       "metrics": {
-        "integrity": 92,
-        "energy": 1015,
-        "temp": 608
+        "integrity": 61,
+        "energy": 1611,
+        "temp": 214
       },
-      "fw_version": "v10.3"
-    },
-    {
-      "id": "ORB-FUS-001",
-      "sector": "ORBITAL-STATION",
-      "color": "cyan",
-      "service": "Fusion-Reactor",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 93,
-        "energy": 3202,
-        "temp": 685
-      },
-      "fw_version": "v12.6"
+      "fw_version": "v11.7"
     },
     {
       "id": "ORB-LIF-002",
@@ -1396,206 +1266,206 @@
       "service": "Life-Support",
       "status": "ACTIVE",
       "metrics": {
-        "integrity": 94,
-        "energy": 2180,
-        "temp": 325
+        "integrity": 93,
+        "energy": 1227,
+        "temp": 493
       },
-      "fw_version": "v12.0"
+      "fw_version": "v10.8"
     },
     {
-      "id": "ORB-AI--003",
+      "id": "ORB-QUA-003",
       "sector": "ORBITAL-STATION",
       "color": "cyan",
-      "service": "AI-Cortex",
-      "status": "ACTIVE",
+      "service": "Quantum-Net",
+      "status": "CRITICAL",
       "metrics": {
-        "integrity": 95,
-        "energy": 2274,
-        "temp": 503
+        "integrity": 71,
+        "energy": 4809,
+        "temp": 747
       },
-      "fw_version": "v12.6"
+      "fw_version": "v12.1"
     },
     {
-      "id": "ORB-QUA-004",
+      "id": "ORB-DEF-004",
+      "sector": "ORBITAL-STATION",
+      "color": "cyan",
+      "service": "Defense-Grid",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 91,
+        "energy": 267,
+        "temp": 502
+      },
+      "fw_version": "v12.7"
+    },
+    {
+      "id": "ORB-QUA-005",
       "sector": "ORBITAL-STATION",
       "color": "cyan",
       "service": "Quantum-Net",
       "status": "ACTIVE",
       "metrics": {
-        "integrity": 93,
-        "energy": 4410,
-        "temp": 790
+        "integrity": 98,
+        "energy": 2502,
+        "temp": 470
       },
-      "fw_version": "v11.0"
+      "fw_version": "v10.4"
     },
     {
-      "id": "ORB-FUS-005",
+      "id": "ORB-QUA-006",
+      "sector": "ORBITAL-STATION",
+      "color": "cyan",
+      "service": "Quantum-Net",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 92,
+        "energy": 1011,
+        "temp": 578
+      },
+      "fw_version": "v12.0"
+    },
+    {
+      "id": "ORB-LIF-007",
+      "sector": "ORBITAL-STATION",
+      "color": "cyan",
+      "service": "Life-Support",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 93,
+        "energy": 1531,
+        "temp": 423
+      },
+      "fw_version": "v12.6"
+    },
+    {
+      "id": "ORB-QUA-008",
+      "sector": "ORBITAL-STATION",
+      "color": "cyan",
+      "service": "Quantum-Net",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 91,
+        "energy": 857,
+        "temp": 554
+      },
+      "fw_version": "v12.8"
+    },
+    {
+      "id": "ORB-FUS-009",
+      "sector": "ORBITAL-STATION",
+      "color": "cyan",
+      "service": "Fusion-Reactor",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 99,
+        "energy": 309,
+        "temp": 356
+      },
+      "fw_version": "v10.3"
+    },
+    {
+      "id": "ORB-FUS-010",
+      "sector": "ORBITAL-STATION",
+      "color": "cyan",
+      "service": "Fusion-Reactor",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 95,
+        "energy": 3470,
+        "temp": 640
+      },
+      "fw_version": "v11.7"
+    },
+    {
+      "id": "ORB-FUS-011",
+      "sector": "ORBITAL-STATION",
+      "color": "cyan",
+      "service": "Fusion-Reactor",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 90,
+        "energy": 4602,
+        "temp": 545
+      },
+      "fw_version": "v11.4"
+    },
+    {
+      "id": "ORB-AI--012",
+      "sector": "ORBITAL-STATION",
+      "color": "cyan",
+      "service": "AI-Cortex",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 91,
+        "energy": 3778,
+        "temp": 840
+      },
+      "fw_version": "v10.0"
+    },
+    {
+      "id": "ORB-QUA-013",
+      "sector": "ORBITAL-STATION",
+      "color": "cyan",
+      "service": "Quantum-Net",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 95,
+        "energy": 3867,
+        "temp": 815
+      },
+      "fw_version": "v11.5"
+    },
+    {
+      "id": "ORB-AI--014",
+      "sector": "ORBITAL-STATION",
+      "color": "cyan",
+      "service": "AI-Cortex",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 98,
+        "energy": 253,
+        "temp": 249
+      },
+      "fw_version": "v10.8"
+    },
+    {
+      "id": "ORB-QUA-015",
+      "sector": "ORBITAL-STATION",
+      "color": "cyan",
+      "service": "Quantum-Net",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 96,
+        "energy": 4848,
+        "temp": 652
+      },
+      "fw_version": "v12.9"
+    },
+    {
+      "id": "ORB-FUS-016",
       "sector": "ORBITAL-STATION",
       "color": "cyan",
       "service": "Fusion-Reactor",
       "status": "ACTIVE",
       "metrics": {
         "integrity": 96,
-        "energy": 3984,
-        "temp": 277
+        "energy": 202,
+        "temp": 341
       },
-      "fw_version": "v12.7"
-    },
-    {
-      "id": "ORB-DEF-006",
-      "sector": "ORBITAL-STATION",
-      "color": "cyan",
-      "service": "Defense-Grid",
-      "status": "CRITICAL",
-      "metrics": {
-        "integrity": 79,
-        "energy": 1609,
-        "temp": 505
-      },
-      "fw_version": "v12.5"
-    },
-    {
-      "id": "ORB-FUS-007",
-      "sector": "ORBITAL-STATION",
-      "color": "cyan",
-      "service": "Fusion-Reactor",
-      "status": "CRITICAL",
-      "metrics": {
-        "integrity": 94,
-        "energy": 2140,
-        "temp": 453
-      },
-      "fw_version": "v10.0"
-    },
-    {
-      "id": "ORB-AI--008",
-      "sector": "ORBITAL-STATION",
-      "color": "cyan",
-      "service": "AI-Cortex",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 95,
-        "energy": 3647,
-        "temp": 174
-      },
-      "fw_version": "v10.3"
-    },
-    {
-      "id": "ORB-QUA-009",
-      "sector": "ORBITAL-STATION",
-      "color": "cyan",
-      "service": "Quantum-Net",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 94,
-        "energy": 2995,
-        "temp": 515
-      },
-      "fw_version": "v11.3"
-    },
-    {
-      "id": "ORB-QUA-010",
-      "sector": "ORBITAL-STATION",
-      "color": "cyan",
-      "service": "Quantum-Net",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 95,
-        "energy": 766,
-        "temp": 470
-      },
-      "fw_version": "v11.3"
-    },
-    {
-      "id": "ORB-DEF-011",
-      "sector": "ORBITAL-STATION",
-      "color": "cyan",
-      "service": "Defense-Grid",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 97,
-        "energy": 2885,
-        "temp": 134
-      },
-      "fw_version": "v12.6"
-    },
-    {
-      "id": "ORB-FUS-012",
-      "sector": "ORBITAL-STATION",
-      "color": "cyan",
-      "service": "Fusion-Reactor",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 94,
-        "energy": 3344,
-        "temp": 428
-      },
-      "fw_version": "v12.1"
-    },
-    {
-      "id": "ORB-DEF-013",
-      "sector": "ORBITAL-STATION",
-      "color": "cyan",
-      "service": "Defense-Grid",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 95,
-        "energy": 2087,
-        "temp": 527
-      },
-      "fw_version": "v12.0"
-    },
-    {
-      "id": "ORB-DEF-014",
-      "sector": "ORBITAL-STATION",
-      "color": "cyan",
-      "service": "Defense-Grid",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 93,
-        "energy": 2229,
-        "temp": 587
-      },
-      "fw_version": "v10.7"
-    },
-    {
-      "id": "ORB-AI--015",
-      "sector": "ORBITAL-STATION",
-      "color": "cyan",
-      "service": "AI-Cortex",
-      "status": "CRITICAL",
-      "metrics": {
-        "integrity": 60,
-        "energy": 3314,
-        "temp": 797
-      },
-      "fw_version": "v10.2"
-    },
-    {
-      "id": "ORB-DEF-016",
-      "sector": "ORBITAL-STATION",
-      "color": "cyan",
-      "service": "Defense-Grid",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 95,
-        "energy": 3518,
-        "temp": 356
-      },
-      "fw_version": "v11.0"
+      "fw_version": "v12.3"
     },
     {
       "id": "ORB-AI--017",
       "sector": "ORBITAL-STATION",
       "color": "cyan",
       "service": "AI-Cortex",
-      "status": "ACTIVE",
+      "status": "CRITICAL",
       "metrics": {
-        "integrity": 92,
-        "energy": 4027,
-        "temp": 600
+        "integrity": 57,
+        "energy": 3398,
+        "temp": 682
       },
-      "fw_version": "v11.7"
+      "fw_version": "v12.8"
     },
     {
       "id": "ORB-FUS-018",
@@ -1605,75 +1475,36 @@
       "status": "ACTIVE",
       "metrics": {
         "integrity": 94,
-        "energy": 2729,
-        "temp": 138
+        "energy": 1496,
+        "temp": 211
       },
-      "fw_version": "v12.2"
+      "fw_version": "v10.7"
     },
     {
-      "id": "ORB-DEF-019",
+      "id": "ORB-QUA-019",
+      "sector": "ORBITAL-STATION",
+      "color": "cyan",
+      "service": "Quantum-Net",
+      "status": "ACTIVE",
+      "metrics": {
+        "integrity": 91,
+        "energy": 4022,
+        "temp": 486
+      },
+      "fw_version": "v11.9"
+    },
+    {
+      "id": "ORB-DEF-020",
       "sector": "ORBITAL-STATION",
       "color": "cyan",
       "service": "Defense-Grid",
       "status": "ACTIVE",
       "metrics": {
         "integrity": 94,
-        "energy": 1273,
-        "temp": 652
+        "energy": 1161,
+        "temp": 811
       },
-      "fw_version": "v10.0"
-    },
-    {
-      "id": "ORB-AI--020",
-      "sector": "ORBITAL-STATION",
-      "color": "cyan",
-      "service": "AI-Cortex",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 91,
-        "energy": 4424,
-        "temp": 326
-      },
-      "fw_version": "v11.0"
-    },
-    {
-      "id": "ORB-QUA-021",
-      "sector": "ORBITAL-STATION",
-      "color": "cyan",
-      "service": "Quantum-Net",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 95,
-        "energy": 1657,
-        "temp": 846
-      },
-      "fw_version": "v10.1"
-    },
-    {
-      "id": "ORB-AI--022",
-      "sector": "ORBITAL-STATION",
-      "color": "cyan",
-      "service": "AI-Cortex",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 100,
-        "energy": 3717,
-        "temp": 870
-      },
-      "fw_version": "v11.2"
-    },
-    {
-      "id": "ORB-AI--023",
-      "sector": "ORBITAL-STATION",
-      "color": "cyan",
-      "service": "AI-Cortex",
-      "status": "ACTIVE",
-      "metrics": {
-        "integrity": 92,
-        "energy": 1426,
-        "temp": 537
-      },
-      "fw_version": "v10.1"
+      "fw_version": "v12.4"
     }
   ],
   "global_integrity": 93
